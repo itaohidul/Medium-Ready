@@ -1,0 +1,6 @@
+{
+  "name": "Kacchi Bhai",
+  "description": "Premium, modern, and traditional Bangladeshi restaurant specializing in heritage Kacchi Biryani. Order now, reserve a table, and find our branches.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
